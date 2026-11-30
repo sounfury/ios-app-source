@@ -1,0 +1,247 @@
+{
+  "name": "sounfury 的 iOS 软件源",
+  "subtitle": "",
+  "description": "",
+  "apps": [
+    {
+      "name": "JHenTai",
+      "bundleIdentifier": "top.jtmonster.jhentai",
+      "developerName": "JTMonster",
+      "subtitle": "A cross-platform manga app made for e-hentai & exhentai by Flutter.",
+      "localizedDescription": "A manga app for E-Hentai, supporting Android & iOS & Windows & MacOS & Linux.\n\nStill in development stage, welcome to submit issues or feature requests.",
+      "iconURL": "https://raw.githubusercontent.com/jiangtian616/JHenTai/refs/heads/master/assets/icon/JHenTai.png",
+      "tintColor": "#E6E623",
+      "category": "entertainment",
+      "screenshots": [
+        {
+          "imageURL": "https://raw.githubusercontent.com/jiangtian616/JHenTai/refs/heads/master/screenshot/archive.jpg",
+          "width": 795,
+          "height": 1633
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/jiangtian616/JHenTai/refs/heads/master/screenshot/detail.png",
+          "width": 795,
+          "height": 1633
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/jiangtian616/JHenTai/refs/heads/master/screenshot/download.jpg",
+          "width": 795,
+          "height": 1633
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/jiangtian616/JHenTai/refs/heads/master/screenshot/mobile_v2.jpg",
+          "width": 795,
+          "height": 1633
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/jiangtian616/JHenTai/refs/heads/master/screenshot/read.jpg",
+          "width": 795,
+          "height": 1633
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/jiangtian616/JHenTai/refs/heads/master/screenshot/search.jpg",
+          "width": 795,
+          "height": 1633
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "Pick up image to search",
+          "NSPhotoLibraryAddUsageDescription": "Pick up image to search",
+          "NSFaceIDUsageDescription": "Auth identity"
+        }
+      },
+      "versions": [
+        {
+          "version": "8.0.18",
+          "buildVersion": "345",
+          "date": "2026-11-05T13:48:21Z",
+          "localizedDescription": "- 合并上游 master 至 182ced71，包含 v8.0.17 和 v8.0.18 的修复\\n- 修复解锁归档等操作时的 403 错误和解析异常\\n- 修复系统代理关闭后仍使用旧代理地址的问题\\n- 桌面端支持通过 -g / --gallery 启动参数直接打开画廊或图片页\\n- 修复 Android 深链接处理导致画廊页面参数被覆盖的问题\\n- 保留多收藏夹聚合搜索、「隐藏已汉化」和黑白／彩色页面图片翻译\\n- iOS 应用显示名为 JHenTai，包名为 top.jtmonster.jhentai\\n\\n--------------------\\n\\n- Merge upstream master through 182ced71, including fixes from v8.0.17 and v8.0.18\\n- Fix 403 errors and parsing failures when unlocking archives and performing related operations\\n- Stop using stale system proxy addresses when the system proxy is disabled\\n- Support opening galleries or image pages with the desktop -g / --gallery launch option\\n- Fix Android deep links overwriting gallery page arguments\\n- Keep multi-category favorite search, Hide translated, and monochrome/color image translation\\n- Use JHenTai as the iOS app name and top.jtmonster.jhentai as the bundle identifier\\n",
+          "downloadURL": "https://github.com/sounfury/JHenTai/releases/download/v8.0.18+345/JHenTai_8.0.18+345.ipa",
+          "size": 23988097
+        }
+      ]
+    },
+    {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "bggRGjQaUbCoE",
+      "subtitle": "使用Flutter开发的BiliBili第三方客户端",
+      "localizedDescription": "使用Flutter开发的BiliBili第三方客户端",
+      "iconURL": "https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/assets/images/logo/logo.png",
+      "tintColor": "#5cb67b",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/assets/screenshots/510shots_so.png",
+          "https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/assets/screenshots/174shots_so.png",
+          "https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/assets/screenshots/850shots_so.png",
+          "https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/assets/screenshots/main_screen.png"
+        ]
+      },
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "2.2.1",
+          "date": "2026-11-14T08:11:53Z",
+          "subtitle": "支持管理粉丝勋章\r\n支持进入直播间自动佩戴对应粉丝牌，默认关\r\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\r\n支持更新已缓存视频的合集信息\r\n支持缓存/更新视频字幕、分段信息、音量均衡信息\r\n支持桌面端推荐 #3463 by @liaolon\r\n直播画中画、媒体通知添加刷新、弹幕显示按钮\r\n直播支持上报心跳、观看直播增加亲密度 #2073\r\n楼中楼评论支持线程式显示、保存评论链 #3351 by @My-Responsitories\r\n\r\n修复 bug\r\n修复音视频音频焦点问题 #2702\r\n修复部分视频评论显示不全 #3504\r\n修复私信失效卡片显示 #3481 by @HChaZZY\r\n修复动态详情页刷新指示器 #3477 by @PYH0809\r\n修复 iOS 登录验证码验证 #3484 by @ngbyspy\r\n修复 iOS 直播全屏底部边距 #3499 by @freejool\r\n修复 #3553 by @Tobiichi-Origuchi\r\n修复乐播旧控制地址导致的投屏失败 #3507 by @TG-Twilight\r\n修复 niri 退出画中画导致鼠标操作异常 #3471 by @Tobiichi-Origuchi\r\n修复播放器音量超过 100% 后的削波失真 #3448 by @No-World co-by @My-Responsitories",
+          "localizedDescription": "支持管理粉丝勋章\r\n支持进入直播间自动佩戴对应粉丝牌，默认关\r\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\r\n支持更新已缓存视频的合集信息\r\n支持缓存/更新视频字幕、分段信息、音量均衡信息\r\n支持桌面端推荐 #3463 by @liaolon\r\n直播画中画、媒体通知添加刷新、弹幕显示按钮\r\n直播支持上报心跳、观看直播增加亲密度 #2073\r\n楼中楼评论支持线程式显示、保存评论链 #3351 by @My-Responsitories\r\n\r\n修复 bug\r\n修复音视频音频焦点问题 #2702\r\n修复部分视频评论显示不全 #3504\r\n修复私信失效卡片显示 #3481 by @HChaZZY\r\n修复动态详情页刷新指示器 #3477 by @PYH0809\r\n修复 iOS 登录验证码验证 #3484 by @ngbyspy\r\n修复 iOS 直播全屏底部边距 #3499 by @freejool\r\n修复 #3553 by @Tobiichi-Origuchi\r\n修复乐播旧控制地址导致的投屏失败 #3507 by @TG-Twilight\r\n修复 niri 退出画中画导致鼠标操作异常 #3471 by @Tobiichi-Origuchi\r\n修复播放器音量超过 100% 后的削波失真 #3448 by @No-World co-by @My-Responsitories",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+          "size": 25053075,
+          "buildVersion": "5655",
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "StillPoets",
+      "bundleIdentifier": "app.stillpoets.client",
+      "developerName": "sounfury",
+      "subtitle": "私有诗集阅读、独立散页与桌面诗笺小组件",
+      "localizedDescription": "让你记住，自己依然是诗人（Still a Poet）。\n\nStillPoets 是一款私有化（BYOD）现代诗集阅读、独立散页管理与桌面小组件联动应用：\n• 双入口结构：EPUB 诗集解析导入与独立散页摘录互不污染\n• 沉浸阅读体验：左右跟手滑切诗、自定义字体与四档字重、偶遇进度保护\n• 三套出版主题：画册风 / 刊物风 / 暗夜极简（支持跟随系统深色模式）\n• 原生桌面小组件：iOS WidgetKit 小/中/大号卡片 + 原地换诗 + 点击高亮直达原诗\n• 私有 WebDAV 同步：兼容坚果云、Nextcloud、群晖 NAS 与 AList/115，凭据仅存系统 Keychain",
+      "iconURL": "https://raw.githubusercontent.com/sounfury/StillPoets/main/resources/icon.png",
+      "tintColor": "BC5B46",
+      "category": "books",
+      "type": "0",
+      "lock": "0",
+      "isLanZouCloud": "0",
+      "version": "0.1.14",
+      "versionDate": "2026-11-30T09:40:00Z",
+      "versionDescription": "• 整诗公共缩进自动规范化与折行错位修复：EPUB 解析、阅读器渲染与整诗分享卡片统一自动剥离整首诗共有的公共前导缩进（如出版 EPUB 常见的全诗统一 4em 缩进），消除整诗右偏与窄屏末尾 1～2 字孤字折行顶左问题，同时完整保留阶梯诗的行间相对缩进；已入库老诗集无需重新导入即可立即生效。\n• 长按选区高亮紧包可见诗句：将诗行剩余相对缩进由行内空格改为外层左边距，长按选中、勾选与直达高亮背景左右对称紧贴诗句本身，不再把左侧缩进空白一并选上，起止拉手与悬浮菜单也同步居中对齐。\n• 阅读排版与字体预览默认中英双语：设置主页「阅读排版与字体」预览条与二级页标本卡移除无双语首项，默认直接展示中英对照台词，轻点即可轮换更多双语诗句试字体。",
+      "downloadURL": "https://github.com/sounfury/StillPoets/releases/download/v0.1.14/StillPoets-0.1.14-ios-arm64-unsigned.ipa",
+      "size": 10054579,
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/sounfury/StillPoets/main/docs/prototypes/stillpoets-v3-shelf-fragments.png",
+        "https://raw.githubusercontent.com/sounfury/StillPoets/main/docs/prototypes/stillpoets-v3-editorial.png",
+        "https://raw.githubusercontent.com/sounfury/StillPoets/main/docs/prototypes/stillpoets-v3-settings.png"
+      ],
+      "versions": [
+        {
+          "version": "0.1.14",
+          "date": "2026-11-30T09:40:00Z",
+          "localizedDescription": "• 整诗公共缩进自动规范化与折行错位修复：EPUB 解析、阅读器渲染与整诗分享卡片统一自动剥离整首诗共有的公共前导缩进（如出版 EPUB 常见的全诗统一 4em 缩进），消除整诗右偏与窄屏末尾 1～2 字孤字折行顶左问题，同时完整保留阶梯诗的行间相对缩进；已入库老诗集无需重新导入即可立即生效。\n• 长按选区高亮紧包可见诗句：将诗行剩余相对缩进由行内空格改为外层左边距，长按选中、勾选与直达高亮背景左右对称紧贴诗句本身，不再把左侧缩进空白一并选上，起止拉手与悬浮菜单也同步居中对齐。\n• 阅读排版与字体预览默认中英双语：设置主页「阅读排版与字体」预览条与二级页标本卡移除无双语首项，默认直接展示中英对照台词，轻点即可轮换更多双语诗句试字体。",
+          "downloadURL": "https://github.com/sounfury/StillPoets/releases/download/v0.1.14/StillPoets-0.1.14-ios-arm64-unsigned.ipa",
+          "size": 10054579,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.13",
+          "date": "2026-11-29T04:29:41Z",
+          "localizedDescription": "• 诗中批注点击弹窗直看：阅读器自动识别诗行与题记中的行内批注标记（如 [1]、① 等），\n轻点即可弹出紧凑批注小窗直接阅读并在多条批注间切换，无需滚动到诗末；诗题旁亦新增快捷批注入口。\n• 云同步提示降噪与首页下拉刷新：启动/回前台/写入防抖等后台自动同步全程静默不弹提示胶囊，\n同步异常统一汇总展示在设置页；首页诗集与散页列表新增原生下拉刷新，仅用户主动触发同步时展示云同步轻胶囊。\n• 默认字体粗细不一根因修复：重构默认阅读字体栈，移除在 iOS/Android 简中环境下导致部分汉字落入日文细明体或残缺字库的回退项，确保默认诗歌正文字重均匀一致。\n• 自定义字体按需云同步：WebDAV 同步页新增「同步导入的字体」开关（仅同步字体本身，不自动更改各端当前阅读字体）；\n云端同步的自定义字体默认不自动下载，在字体设置页以云朵标识展示，点击后才按需下载并校验 SHA-256。",
+          "downloadURL": "https://github.com/sounfury/StillPoets/releases/download/v0.1.13/StillPoets-0.1.13-ios-arm64-unsigned.ipa",
+          "size": 10050588,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.12",
+          "date": "2026-11-28T16:13:47Z",
+          "localizedDescription": "• 选区拉手防边缘误触优化：诗行高亮改为紧贴实际诗句宽度，起止手柄重构为首行顶边与\n末行底边的居中 ──●── 宽热区拉手（96×28~34dp，强制远离屏幕左右边缘 ≥ 80dp），\n彻底避免触发手机系统侧滑返回手势。\n• 点选扩选与菜单避让打磨：选区激活后支持直接轻点其他诗句一键扩选，按偏已选文字不误关；\n悬浮菜单上方净空 20dp 彻底避开上手柄，并新增菜单右上 × 关闭按钮。",
+          "downloadURL": "https://github.com/sounfury/StillPoets/releases/download/v0.1.12/StillPoets-0.1.12-ios-arm64-unsigned.ipa",
+          "size": 10001535,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.11",
+          "date": "2026-11-28T15:27:39Z",
+          "localizedDescription": "• 读书级长按跨行/跨段选区（带起止圆点竖杆手柄）：长按任意诗行（桌面端兼容右键）\n即可高亮选中并显示首尾拖拽手柄，拖动手柄可跨行、跨诗节丝滑扩选或反向翻转，\n选区底色即时跟手无延迟。\n• 全功能悬浮操作菜单：顶栏实时显示已选行数，内置一键 选本节 / 全选 / 勾选\n（保留非连续多选模式），主操作区一步直达 复制 / 留散页 / 设为金句 / 分享。\n• 开源协议确立与文档同步：正式采用 GPL-3.0 开源协议（新增根目录 LICENSE\n并同步油猴脚本 @license），全面更新 README.md 与 AGENTS.md 开发指南。",
+          "downloadURL": "https://github.com/sounfury/StillPoets/releases/download/v0.1.11/StillPoets-0.1.11-ios-arm64-unsigned.ipa",
+          "size": 9999995,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.10",
+          "date": "2026-11-28T13:32:19Z",
+          "localizedDescription": "• 阅读器长按悬浮菜单与顶栏精简：长按段落（≤8行选整节、>8行选单行，兼容右键）唤出\n复制 / 分享 / 留散页 / 勾选；移除顶栏书签，顶栏分享纯化为整诗。\n• 目录实时全文检索与全局搜索增强：目录抽屉支持按诗题与正文实时多词检索；\n全局搜索新增命中摘要、所属书名与跳转高亮定位。\n• 底部抽屉滚动修复：修复目录、排版、更新日志等底部抽屉长列表划不到底问题。\n• 油猴脚本 Z-Library 投递增强（v0.1.5）：兼容新版异步渲染与 Shadow DOM，\n内联直投按钮栏、跨源 CDN 下载绕过 CORS 并还原中文文件名乱码。\n• 全仓架构重构与 8 项 CI 质量门禁全绿：前后端按领域拆解大文件与高复杂度函数，\n接入 Woodpecker 8 项质量门禁并全部清零通过。",
+          "downloadURL": "https://github.com/sounfury/StillPoets/releases/download/v0.1.10/StillPoets-0.1.10-ios-arm64-unsigned.ipa",
+          "size": 9989289,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.9",
+          "date": "2026-11-28T09:27:40Z",
+          "localizedDescription": "• 零部署 Web 书库管理与 Z-Library 一键投递（油猴脚本）：新增单文件零依赖油猴脚本 [scripts/stillpoets-manager.user.js](https://raw.githubusercontent.com/sounfury/StillPoets/main/scripts/stillpoets-manager.user.js)（支持 GitHub Raw 直装自动更新与 Greasy Fork 同步）；提供独立可信入口的纸书极简风全屏管理台（Shadow DOM 隔离，绝不在第三方页面暴露 WebDAV 密码输入），支持 2A 累计稀疏快照读写（仅管理 groups / books 绝不污染收藏/散页/进度/统计）、批量移组/标星/软删、安全墓碑原件清理、多本 EPUB 拖拽投递及 Z-Library 详情页复用登录态一键投递。\n• WebDAV inbox/ 任意移动设备无感消费：新增 StillPoets/inbox/<bookId>.ready.json 就绪清单协议与 Book.ContentPath 不可变构建路径（SQLite 自动幂等补列，完全兼容旧书）；电脑端投递后，无论接下来先打开 iPhone 还是 Android 平板，均会在同步时自动校验 SHA-256、复用远端原件免重传、写入独立 builds/<attemptId>/parsed.spbook.json.gz 防并发覆盖，并在新快照回读验证包含该书后再逐书清理清单。\n• 切回前台自动防抖同步：补齐 App 从后台切回前台（OnAppActivated）的 15 秒冷却静默同步，先秒拉元数据刷新书架再后台消费新书，电脑端整理的分类与投递的诗集切回手机即无感可见。",
+          "downloadURL": "https://github.com/sounfury/StillPoets/releases/download/v0.1.9/StillPoets-0.1.9-ios-arm64-unsigned.ipa",
+          "size": 9942372,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.8",
+          "date": "2026-11-28T08:40:28Z",
+          "localizedDescription": "• 高清分享卡片导出（Phase 3）：新增纯 Go 离屏 3× 高清 PNG（1080px 宽、动态自然高度）卡片渲染引擎，所见即所得复用当前自定义字体、棉纸肌理与书封样式；覆盖 单句卡片（散页详情 / 阅读器划选）、整诗长图 / 本诗金句（阅读器顶栏）、诗集精选合辑（目录抽屉 & 完读弹窗）、完读纪念卡（完读墙详情）与 周期读诗报告长图（统计页顶部周期栏，含热力图、24h 节律与常读诗人榜）五大场景。\n• 5 套纸书模板 × 5 套纸色与双端直存：内置极简纸笺、古典印章（双线书框 + 矢量朱文印）、刊物版式、日历诗笺、画册留白 5 套模板，配色打通 App 画册/刊物/暗夜主题并新增宣纸素笺与复古牛皮纸，支持角标开关；新增原生 photosaver 模块支持 Android（MediaStore 零权限）与 iOS（PHPhotoLibrary）一键存相册及系统原生纯图分享。\n• 更新日志抽屉体验优化：「关于 → 更新日志」下拉抽屉限制仅展示最新前 5 条版本记录，并提供直达 GitHub Releases 的外链入口以便按需查阅更多历史版本。",
+          "downloadURL": "https://github.com/sounfury/StillPoets/releases/download/v0.1.8/StillPoets-0.1.8-ios-arm64-unsigned.ipa",
+          "size": 9920427,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.7",
+          "date": "2026-11-25T06:00:30Z",
+          "localizedDescription": "• Phase 3 完整读诗统计看板：新增全局时间窗口（本周 / 本月 / 今年 / 全部）、52 周与按自然年读诗热力图（点选任意日期下钻当日读诗列表并直达原诗）、昼夜阅读节律（五时段矢量环图 / 24 小时柱状图切换）、完读诗集墙与回望卡弹窗、诗人作者云（综合 / 读过 / 精选三权重切换及诗人档案下钻）；同步扩展 SQLite v4 reading_events 与 WebDAV 跨端确定性合集同步。\n• 书架原地批量整理与长按单本操作：书架「我的诗集」新增「整理」原地多选模式（含空分组「从书架选入」定向挑书、单层「移入分组」弹窗与一键「新建分组并移入」）；长按/右键任意书封直接弹出单本快捷管理弹窗，支持单层胶囊改分组、标为完读、清缓存与删书（兼容未下载云端诗集）。\n• 修复桌面小组件提前换诗问题：小组件时间线改为基于日期与诗池的一致性哈希确定性排序，无变更时跳过冗余重写；Android 与 iOS 桥接层改为按 poolRevision 控制手动偏移归零（并修复 iOS App Group 时间戳 31-bit 截断问题），冷启动、WebDAV 同步或调整主题/字号/间隔均不再提前打断设定的 3 小时等换诗周期。",
+          "downloadURL": "https://github.com/sounfury/StillPoets/releases/download/v0.1.7/StillPoets-0.1.7-ios-arm64-unsigned.ipa",
+          "size": 9776817,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.6",
+          "date": "2026-11-24T17:16:22Z",
+          "localizedDescription": "• 修复 WebDAV 换盘后远端缺失诗集正文的问题：每次同步自动巡检远端 books/ 目录，若发现本机已下载的诗集在当前网盘缺失（含升版前已切盘的存量设备），自动补入上传队列并立即补传。\n• 支持从本地已下载正文无损救援迁移：当诗集当初由其他设备导入、本机仅按需下载了正文且旧 WebDAV 已不可达时，支持直接复用本地缓存或从 SQLite 诗篇重建 .spbook.json.gz 上传并同步更新校验哈希，其他端拉取即可直接阅读。\n• 优化按需下载缓存与同步报错透出：按需下载诗集时顺手保留 .spbook.json.gz 离线校验副本；WebDAV 状态卡片直接展示最近上传异常详情，排障不再黑盒。",
+          "downloadURL": "https://github.com/sounfury/StillPoets/releases/download/v0.1.6/StillPoets-0.1.6-ios-arm64-unsigned.ipa",
+          "size": 9640715,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.5",
+          "date": "2026-11-24T16:44:34Z",
+          "localizedDescription": "• 修复切换 WebDAV 后诗集正文迁移：更换 WebDAV 网盘或同步目录时，自动迁移诗集正文与原文件至新工作区，并为不同工作区独立保管系统密钥链凭据，解决换盘后拉取异常。\n• 内置默认文案焕新（致敬《死亡诗社》）：将设置页排版预览、空书架引导、关于页扉页、平板空阅读器以及 iOS / Android 双端桌面小组件空态与预览文案统一替换为《死亡诗社》经典台词（含梭罗《瓦尔登湖》开场白，4×4 大号组件同步适配）。\n• 排版试看体验与隐秘巧思：优化自定义字体预览的中英对照体验；另外在应用里悄悄藏了一两处留给有缘人的小惊喜，等你偶然遇见。",
+          "downloadURL": "https://github.com/sounfury/StillPoets/releases/download/v0.1.5/StillPoets-0.1.5-ios-arm64-unsigned.ipa",
+          "size": 9632143,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.4",
+          "date": "2026-11-24T15:35:35Z",
+          "localizedDescription": "• Android 应用内自动更新与更新小弹窗：每次进入应用（冷启动及切回前台）自动检测 GitHub Releases 新版本，发现新版本时弹出轻量纸书风小弹窗，支持预览 Markdown 更新日志与包体大小。\n• 应用内流式下载、完整性校验与无缝安装：点击「立即更新」后弹窗原地展示下载进度条与实时网速，自动完成 SHA-256 校验并拉起 Android 系统安装器；首次授权「允许安装未知应用」返回应用后自动衔接安装，无需重复下载。\n• 固定正式 Release 签名与校验产物：Android 构建工作流接入固定 Keystore 正式签名，并随 Release 同步发布 .sha256 / SHA256SUMS.txt 校验文件。",
+          "downloadURL": "https://github.com/sounfury/StillPoets/releases/download/v0.1.4/StillPoets-0.1.4-ios-arm64-unsigned.ipa",
+          "size": 9612959,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.3",
+          "date": "2026-11-24T15:13:02Z",
+          "localizedDescription": "• WebDAV / OpenList + 115 同步链路大幅提速：优先 ListDir 并缓存已确认目录（避免每次重复 MKCOL/PROPFIND）、持久化远端设备已合并代次跳过未变化快照重复 GET（常规无变更同步压缩至 1 次请求）、清理旧代次复用本机已校验 LocalRev、原始大文件 .epub 改用轻量 PROPFIND Depth:0 属性校验，并按工作区复用 HTTP 连接池。\n• 更新日志升级为三级底部抽屉 + 原生 Markdown 渲染：「关于 StillPoets」页内收敛为「更新日志」入口，点击弹出可拖拽底部抽屉，使用原生 Markdown 排版完整展示历次更新说明。\n• 修复 iOS 二级页面顶部大面积空白：移除二级页顶栏对顶部安全区的重复叠加，与主顶栏保持一致高度。\n• 阅读排版与字体防误触重排：将「正文字号」与「行距倍数」滑块收纳进「阅读排版与字体」二级页，设置主页仅保留只读预览条与入口摘要。",
+          "downloadURL": "https://github.com/sounfury/StillPoets/releases/download/v0.1.3/StillPoets-0.1.3-ios-arm64-unsigned.ipa",
+          "size": 9575472,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.2",
+          "date": "2026-11-24T13:40:39Z",
+          "localizedDescription": "• 全新正式版 App 图标（展开的诗集与秋叶）：采用画册风鼠尾草绿底、赤陶精装书壳、暖棉纸双页与轻栖赤陶秋叶\n• 双端原生图标规范适配：同步配置 iOS 无透明通道 AppIcon 与 Android 8.0+ 自适应图标（108dp 透明前景层 + #C8D3BE 背景层）",
+          "downloadURL": "https://github.com/sounfury/StillPoets/releases/download/v0.1.2/StillPoets-0.1.2-ios-arm64-unsigned.ipa",
+          "size": 9271890,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.1",
+          "date": "2026-11-24T08:35:47Z",
+          "localizedDescription": "• 新增 WebDAV 同步等待动画与实时阶段提示\n• 设置页重排与二级页面架构\n• 新增 4 档正文字重与自定义字体管理\n• 新增「关于 StillPoets」页、版本检查与脱敏诊断日志\n• 修复大号桌面小组件长摘要排版",
+          "downloadURL": "https://github.com/sounfury/StillPoets/releases/download/v0.1.1/StillPoets-0.1.1-ios-arm64-unsigned.ipa",
+          "size": 7365876,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-11-23T15:07:03Z",
+          "localizedDescription": "• StillPoets V1.0 首个双端发布版：EPUB 诗集解析、独立散页、WebDAV 同步与 iOS/Android 原生桌面小组件。",
+          "downloadURL": "https://github.com/sounfury/StillPoets/releases/download/v0.1.0/StillPoets-0.1.0-ios-arm64-unsigned.ipa",
+          "size": 7265056,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
