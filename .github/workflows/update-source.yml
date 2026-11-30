@@ -1,0 +1,55 @@
+name: Update iOS source
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+  push:
+    branches: [main]
+    paths:
+      - sources.txt
+      - .github/workflows/update-source.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-ios-source
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: python -m pip install altgen==0.2.12
+
+      - name: Fetch and merge sources
+        shell: bash
+        run: |
+          source_dir=$(mktemp -d)
+          trap 'rm -rf "$source_dir"' EXIT
+          inputs=()
+          while IFS= read -r url || [[ -n "$url" ]]; do
+            [[ -n "$url" ]] || continue
+            file="$source_dir/${#inputs[@]}.json"
+            curl --fail --silent --show-error --location \
+              --proto '=https' --proto-redir '=https' \
+              --retry 3 --max-time 30 "$url" --output "$file"
+            jq -e '.apps | type == "array" and length > 0' "$file" > /dev/null
+            inputs+=("$file")
+          done < sources.txt
+          altgen merge --name 'sounfury 的 iOS 软件源' -o apps.json "${inputs[@]}"
+          jq -e '[.apps[].bundleIdentifier] | length == (unique | length)' apps.json > /dev/null
+
+      - name: Publish apps.json
+        run: |
+          git add apps.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update iOS software source'
+          git push origin HEAD:main
