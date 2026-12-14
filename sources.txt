@@ -1,3 +1,4 @@
 https://raw.githubusercontent.com/sounfury/StillPoets/main/apps.json
 https://raw.githubusercontent.com/ankhyk/piliplus-altstore-source/main/generated/app.json
 https://raw.githubusercontent.com/sounfury/JHenTai/master/altsource/AltSource.json
+https://github.com/sounfury/sts2-ios-launcher-public/releases/latest/download/altstore-source.json
