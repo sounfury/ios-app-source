@@ -98,6 +98,40 @@
       ]
     },
     {
+      "name": "PiliPlus Claw",
+      "bundleIdentifier": "com.sounfury.piliplus.claw",
+      "developerName": "sounfury (fork of bggRGjQaUbCoE)",
+      "subtitle": "PiliPlus · 接入 OpenBiliClaw AI 推荐源",
+      "localizedDescription": "基于 PiliPlus 构建，新增自托管 OpenBiliClaw AI 推荐源支持（独立 Bundle ID：com.sounfury.piliplus.claw，可与原生 PiliPlus 共存安装）。",
+      "iconURL": "https://raw.githubusercontent.com/sounfury/PiliPlus/main/assets/images/logo/logo.png",
+      "tintColor": "#5cb67b",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          "https://raw.githubusercontent.com/sounfury/PiliPlus/main/assets/screenshots/510shots_so.png",
+          "https://raw.githubusercontent.com/sounfury/PiliPlus/main/assets/screenshots/174shots_so.png",
+          "https://raw.githubusercontent.com/sounfury/PiliPlus/main/assets/screenshots/850shots_so.png",
+          "https://raw.githubusercontent.com/sounfury/PiliPlus/main/assets/screenshots/main_screen.png"
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.2.1",
+          "buildVersion": "5683",
+          "date": "2026-12-15T10:33:17Z",
+          "subtitle": "新增自托管 OpenBiliClaw AI 推荐源，支持推荐理由查看与反馈回传。",
+          "localizedDescription": "基于 PiliPlus 构建，新增自托管 OpenBiliClaw AI 推荐源支持，支持独立 Bundle ID 与原生 PiliPlus 共存。",
+          "downloadURL": "https://github.com/sounfury/PiliPlus/releases/download/claw-v2.2.1-5683/PiliPlusClaw_ios_2.2.1_5683.ipa",
+          "size": 25121553,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
       "name": "StillPoets",
       "bundleIdentifier": "app.stillpoets.client",
       "developerName": "sounfury",
