@@ -117,6 +117,16 @@
       "versions": [
         {
           "version": "2.2.1",
+          "buildVersion": "5684",
+          "date": "2026-12-15T12:26:24Z",
+          "subtitle": "新增自托管 OpenBiliClaw AI 推荐源，支持推荐理由查看与反馈回传。",
+          "localizedDescription": "基于 PiliPlus 构建，新增自托管 OpenBiliClaw AI 推荐源与播放页互动事件实时同步（点赞/投币/三连/收藏/点踩/分享/评论/弹幕），支持独立 Bundle ID 与原生 PiliPlus 共存。",
+          "downloadURL": "https://github.com/sounfury/PiliPlus/releases/download/claw-v2.2.1-5684/PiliPlusClaw_ios_2.2.1_5684.ipa",
+          "size": 25141275,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.2.1",
           "buildVersion": "5683",
           "date": "2026-12-15T10:33:17Z",
           "subtitle": "新增自托管 OpenBiliClaw AI 推荐源，支持推荐理由查看与反馈回传。",
