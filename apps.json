@@ -339,11 +339,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "buildVersion": "114",
-          "date": "2026-12-13T01:25:37Z",
+          "buildVersion": "120",
+          "date": "2026-12-25T13:29:34Z",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "size": 65666672,
-          "sha256": "0b57b388430201b60eca3b4d2d7629528fdd47a49ea2bcb1e5de51b5163641a9",
+          "size": 71157826,
+          "sha256": "e07cd2102a5a267f03fa5b8c9059c982c17e6f5fc197e7b5e899a0b2bcbefeda",
           "minOSVersion": "16.4"
         }
       ],
