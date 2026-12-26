@@ -40,6 +40,11 @@ jobs:
               --proto '=https' --proto-redir '=https' \
               --retry 3 --max-time 30 "$url" --output "$file"
             jq -e '.apps | type == "array" and length > 0' "$file" > /dev/null
+            # The Nightly feed includes other apps; retain only the curated Swipt entry.
+            if [[ "$url" == 'https://packages.swipt.io/nightly/altstore.json' ]]; then
+              jq -e '.apps |= map(select(.bundleIdentifier == "io.nekohasekai.swipt")) | select(.apps | length == 1) | .news = []' "$file" > "$file.filtered"
+              mv "$file.filtered" "$file"
+            fi
             inputs+=("$file")
           done < sources.txt
           altgen merge --name 'sounfury 的 iOS 软件源' -o apps.json "${inputs[@]}"
